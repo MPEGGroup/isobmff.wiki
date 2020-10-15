@@ -1,4 +1,3 @@
-
 ``` c
 typedef struct MP4SLConfigSettingsRecord {
             u32 predefined;

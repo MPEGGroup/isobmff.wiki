@@ -999,7 +999,7 @@ ISOErr ISOGetMediaSample( ISOMedia theMedia, ISOHandle outSample,
             u32 *outSampleFlags );
 ```
 
-Returns a sample from the media, given the sample's index. Parameters include:
+Returns a closest sample from the media, given the desired decoding time. Parameters include:
 
 `outSample`
 The data for the desired sample. This is the raw access unit without any headers.
@@ -1040,7 +1040,7 @@ ISOErr ISOGetMediaSampleWithPad( ISOMedia theMedia,
             u32 outSampleFlags, u8* outPad );
 ```
 
-Returns a sample from the media, given the sample's index. If the track has no recorded padding table (no padding information) then the padding value returned will be 0xF8. This is not a legal value for actual padding and should not be supplied to calls which add samples.
+Returns a closest sample from the media, given the desired decoding time. If the track has no recorded padding table (no padding information) then the padding value returned will be 0xF8. This is not a legal value for actual padding and should not be supplied to calls which add samples.
 
 ### ISOGetMediaSampleCount
 
