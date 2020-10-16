@@ -1,5 +1,7 @@
 # The reference software API
 
+This file was automatically generated using *create_single_page_api.sh*. **Do not modify this file**, use the script instead.
+
 This section contains documentation for the public exported API of the reference software. You are advised to use only the functions documented here. All function prototypes can be found in ISOMovies.h.
 
 ---
